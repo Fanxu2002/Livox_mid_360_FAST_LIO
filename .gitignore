@@ -1,0 +1,17 @@
+# colcon
+build/
+install/
+log/
+
+# data
+*.mcap
+*.pcd
+
+# python
+__pycache__/
+*.pyc
+
+# editor / os
+.vscode/
+.idea/
+.DS_Store
